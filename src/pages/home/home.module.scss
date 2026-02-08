@@ -1,0 +1,154 @@
+.main {
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 20px;
+    padding: 0 20px;
+
+    img {
+        flex: 1;
+        display: block;
+        max-width: 100%;
+        min-width: 0;
+        height: auto;
+        object-fit: contain;
+
+
+    }
+}
+
+.info {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+
+    h1 {
+        font-family: 'Source Sans 3', sans-serif;
+        font-weight: 700;
+        font-size: 90px;
+        color: #205691;
+        max-width: 45rem;
+    }
+
+    p {
+        font-family: 'Inter', sans-serif;
+        font-size: 24px;
+        font-weight: 400;
+        color: #205691;
+        max-width: 45rem;
+    }
+
+    button {
+        max-width: 332px;
+        padding: 20px 0;
+        background-color: #FD7267;
+        color: #fff;
+        font-family: "Source Sans 3", sans-serif;
+        font-size: 24px;
+        font-weight: 600;
+        border: none;
+        cursor: pointer;
+    }
+}
+
+.infoDados {
+    display: flex;
+    justify-content: space-between;
+
+
+    h2,
+    h3 {
+        color: #205691;
+        text-align: center;
+    }
+
+    h2 {
+        font-family: "Source Sans 3", sans-serif;
+        font-size: 50px;
+        font-weight: 700;
+    }
+
+    h3 {
+        font-family: "Inter", sans-serif;
+        font-size: 16px;
+        font-weight: 400;
+    }
+}
+
+@media (max-width: 768px){
+    .main {
+        flex-direction: column;
+        align-items: center;
+        height: auto;
+
+        img {
+            max-width: 522px;
+
+        }
+    }
+}
+
+
+@media (max-width: 768px) {
+  .main {
+    flex-direction: column; 
+    align-items: center;
+    text-align: center;
+    padding: 40px 15px;
+    gap: 30px;
+
+    img {
+      order: 2; 
+      max-width: 300px; 
+      height: auto;
+      margin-top: 20px;
+    }
+  }
+
+  .info {
+    order: 1;
+    align-items: center;
+
+    h1 {
+      font-size: 32px; 
+      line-height: 1.2;
+      margin-bottom: 15px;
+    }
+
+    p {
+      font-size: 16px;
+      line-height: 1.5;
+      margin-bottom: 25px;
+    }
+
+    button {
+      width: 100%;
+      max-width: 280px;
+      font-size: 18px;
+      padding: 15px 0;
+      margin-bottom: 40px;
+    }
+  }
+
+  .infoDados {
+    display: flex;
+    flex-direction: row; 
+    justify-content: space-between;
+    width: 100%;
+    gap: 10px;
+
+    article {
+      flex: 1;
+
+      h2 {
+        font-size: 24px; 
+        margin-bottom: 5px;
+      }
+
+      h3 {
+        font-size: 11px; // Legenda compacta
+        line-height: 1.2;
+      }
+    }
+  }
+}

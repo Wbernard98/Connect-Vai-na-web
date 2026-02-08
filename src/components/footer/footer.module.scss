@@ -1,0 +1,17 @@
+.footer {
+  width: 100%;
+  background-color: #dfdfdf; 
+  padding: 20px 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: auto; 
+
+  p {
+    color: #333333;
+    font-size: 14px;
+    text-align: center;
+    margin: 0;
+    font-family: 'Inter', sans-serif;
+  }
+}
